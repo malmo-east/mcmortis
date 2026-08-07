@@ -27,6 +27,9 @@ importers:
       eslint-plugin-minecraft-linting:
         specifier: ^2.0.10
         version: 2.0.12(supports-color@8.1.1)
+      just-scripts:
+        specifier: ^2.6.2
+        version: 2.6.2
       source-map:
         specifier: ^0.7.4
         version: 0.7.6
