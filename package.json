@@ -1,8 +1,8 @@
 {
   "name": "mcmortis",
   "version": "0.1.0",
-  "productName": "Minecraft addon",
-  "description": "Minecraft addon",
+  "productName": "Mortis",
+  "description": "Minecraft Bedrock addon that saves your death location and returns loot when you respawn",
   "private": true,
   "devDependencies": {
     "@minecraft/core-build-tasks": "^5.5.0",
